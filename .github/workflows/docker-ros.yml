@@ -60,7 +60,7 @@ jobs:
           target: run
           image-tag: lyrical
           enable-push-as-latest: 'true'
-          base-image: ros:lyrical-ros-base # TODO: rwthika/ros2:lyrical
+          base-image: rwthika/ros2:lyrical
           rmw-implementation: rmw_zenoh_cpp
           command: ros2 launch etsi_its_conversion converter.launch.py
           enable-recursive-vcs-import: 'false'

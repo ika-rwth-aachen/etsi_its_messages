@@ -59,7 +59,7 @@ ros2-lyrical:
     TARGET: dev,run
     IMAGE_TAG: lyrical
     ENABLE_PUSH_AS_LATEST: 'true'
-    BASE_IMAGE: ros:lyrical-ros-base # TODO: rwthika/ros2:lyrical
+    BASE_IMAGE: rwthika/ros2:lyrical
     RMW_IMPLEMENTATION: rmw_zenoh_cpp
     COMMAND: ros2 launch etsi_its_conversion converter.launch.py
     ENABLE_INDUSTRIAL_CI: 'true'
