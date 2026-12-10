@@ -2,6 +2,17 @@
 Changelog for package etsi_its_msgs_utils
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+3.6.0 (2026-12-10)
+------------------
+* Merge pull request `#124 <https://github.com/ika-rwth-aachen/etsi_its_messages/issues/124>`_ from ika-rwth-aachen/ros2-lyrical
+  Add ROS 2 Lyrical to CI
+* Merge pull request `#127 <https://github.com/ika-rwth-aachen/etsi_its_messages/issues/127>`_ from virtual-vehicle/feature/rtcmem_ts
+* Merge pull request `#128 <https://github.com/ika-rwth-aachen/etsi_its_messages/issues/128>`_ from ika-rwth-aachen/fix/geographiclib-export
+  Fix RHEL builds and reduce generated coding documentation
+* Merge pull request `#125 <https://github.com/ika-rwth-aachen/etsi_its_messages/issues/125>`_ from cubesys-GmbH/replace_ament_target_dependencies
+  cmake: replace deprecated ament_target_dependencies invocations
+* Contributors: Lennart Reiher, Patrizia Neubauer
+
 3.5.0 (2026-06-06)
 ------------------
 * Merge pull request `#120 <https://github.com/ika-rwth-aachen/etsi_its_messages/issues/120>`_ from ika-rwth-aachen/copyright-without-year

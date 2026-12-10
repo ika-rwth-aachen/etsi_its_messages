@@ -2,6 +2,11 @@
 Changelog for package etsi_its_vam_ts_msgs
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+3.6.0 (2026-12-10)
+------------------
+* Merge remote-tracking branch 'upstream/main' into feature/rtcmem_ts
+* Contributors: Patrizia Neubauer
+
 3.5.0 (2026-06-06)
 ------------------
 * Merge pull request `#120 <https://github.com/ika-rwth-aachen/etsi_its_messages/issues/120>`_ from ika-rwth-aachen/copyright-without-year

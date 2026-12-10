@@ -2,6 +2,13 @@
 Changelog for package etsi_its_msgs
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
+3.6.0 (2026-12-10)
+------------------
+* Merge pull request `#127 <https://github.com/ika-rwth-aachen/etsi_its_messages/issues/127>`_ from virtual-vehicle/feature/rtcmem_ts
+* Merge pull request `#125 <https://github.com/ika-rwth-aachen/etsi_its_messages/issues/125>`_ from cubesys-GmbH/replace_ament_target_dependencies
+  cmake: replace deprecated ament_target_dependencies invocations
+* Contributors: Lennart Reiher, Patrizia Neubauer
+
 3.5.0 (2026-06-06)
 ------------------
 * Merge pull request `#119 <https://github.com/ika-rwth-aachen/etsi_its_messages/issues/119>`_ from psprenger1/feature/ivim_sync_main
