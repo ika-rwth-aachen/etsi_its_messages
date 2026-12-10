@@ -26,7 +26,7 @@ jobs:
           platform: amd64
           target: run
           image-tag: humble
-          base-image: rwthika/ros2:humble
+          base-image: rwthika/ros2:humble-ros-base-v26.11b
           command: ros2 launch etsi_its_conversion converter.launch.py
           enable-recursive-vcs-import: 'false'
 
@@ -39,7 +39,7 @@ jobs:
           platform: amd64
           target: run
           image-tag: jazzy
-          base-image: rwthika/ros2:jazzy
+          base-image: rwthika/ros2:jazzy-ros-base-v26.11b
           rmw-implementation: rmw_zenoh_cpp
           command: ros2 launch etsi_its_conversion converter.launch.py
           enable-recursive-vcs-import: 'false'
@@ -53,7 +53,7 @@ jobs:
           platform: amd64
           target: run
           image-tag: kilted
-          base-image: rwthika/ros2:kilted
+          base-image: rwthika/ros2:kilted-ros-base-v26.11b
           rmw-implementation: rmw_zenoh_cpp
           command: ros2 launch etsi_its_conversion converter.launch.py
           enable-recursive-vcs-import: 'false'
@@ -67,7 +67,7 @@ jobs:
           target: run
           image-tag: lyrical
           enable-push-as-latest: 'true'
-          base-image: rwthika/ros2:lyrical
+          base-image: rwthika/ros2:lyrical-ros-base-v26.11b
           rmw-implementation: rmw_zenoh_cpp
           command: ros2 launch etsi_its_conversion converter.launch.py
           enable-recursive-vcs-import: 'false'

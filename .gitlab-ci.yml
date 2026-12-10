@@ -14,7 +14,7 @@ ros2-humble:
     PLATFORM: amd64,arm64
     TARGET: dev,run
     IMAGE_TAG: humble
-    BASE_IMAGE: rwthika/ros2:humble
+    BASE_IMAGE: rwthika/ros2:humble-ros-base-v26.11b
     COMMAND: ros2 launch etsi_its_conversion converter.launch.py
     ENABLE_INDUSTRIAL_CI: 'true'
     ENABLE_RECURSIVE_VCS_IMPORT: 'false'
@@ -28,7 +28,7 @@ ros2-jazzy:
     PLATFORM: amd64,arm64
     TARGET: dev,run
     IMAGE_TAG: jazzy
-    BASE_IMAGE: rwthika/ros2:jazzy
+    BASE_IMAGE: rwthika/ros2:jazzy-ros-base-v26.11b
     RMW_IMPLEMENTATION: rmw_zenoh_cpp
     COMMAND: ros2 launch etsi_its_conversion converter.launch.py
     ENABLE_INDUSTRIAL_CI: 'true'
@@ -43,7 +43,7 @@ ros2-kilted:
     PLATFORM: amd64,arm64
     TARGET: dev,run
     IMAGE_TAG: kilted
-    BASE_IMAGE: rwthika/ros2:kilted
+    BASE_IMAGE: rwthika/ros2:kilted-ros-base-v26.11b
     RMW_IMPLEMENTATION: rmw_zenoh_cpp
     COMMAND: ros2 launch etsi_its_conversion converter.launch.py
     ENABLE_INDUSTRIAL_CI: 'true'
@@ -59,7 +59,7 @@ ros2-lyrical:
     TARGET: dev,run
     IMAGE_TAG: lyrical
     ENABLE_PUSH_AS_LATEST: 'true'
-    BASE_IMAGE: rwthika/ros2:lyrical
+    BASE_IMAGE: rwthika/ros2:lyrical-ros-base-v26.11b
     RMW_IMPLEMENTATION: rmw_zenoh_cpp
     COMMAND: ros2 launch etsi_its_conversion converter.launch.py
     ENABLE_INDUSTRIAL_CI: 'true'
